@@ -841,3 +841,20 @@ body{padding-top:var(--safe-t);padding-bottom:var(--safe-b)}
 .hero-details{position:relative}
 /* Тонкая линия под надписью — по ширине текста, не во всю колонку. */
 .paper-hero .hero-details:hover{border-color:var(--olive)}
+.details .evening-note {
+  margin-block-start: clamp(32px, 5vw, 56px);
+  padding: clamp(20px, 4vw, 32px);
+  background: #e9ebdf;
+  color: var(--olive);
+}
+.evening-note h3 {
+  margin: 0 0 8px;
+  font: 500 clamp(26px, 4vw, 34px)/1.15 'Cormorant Garamond', Georgia, serif;
+}
+.details .evening-note p {
+  margin: 0;
+  max-width: 54ch;
+  font-size: 17px;
+  line-height: 1.55;
+  color: inherit;
+}

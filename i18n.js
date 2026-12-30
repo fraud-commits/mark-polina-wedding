@@ -86,6 +86,7 @@ const I18N_EN = {
 
   // дресс-код
   'ДРЕСС-КОД': 'DRESS CODE',
+  'Формат вечера': 'About the evening',
   'Будем рады провести этот вечер с вами в кругу взрослых. Спасибо за понимание 🤍': 'We’d love to share this evening with you as an adults-only celebration. Thank you for understanding 🤍',
   'Будет': 'Look',
   'красиво': 'beautiful',
