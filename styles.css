@@ -841,8 +841,10 @@ body{padding-top:var(--safe-t);padding-bottom:var(--safe-b)}
 .hero-details{position:relative}
 /* Тонкая линия под надписью — по ширине текста, не во всю колонку. */
 .paper-hero .hero-details:hover{border-color:var(--olive)}
-.details .evening-note {
-  margin: 20px 0 0;
+.wishes .evening-note {
+  margin: 26px auto 0;
+  max-width: 52ch;
   font-size: 15px;
   line-height: 1.6;
+  color: inherit;
 }
